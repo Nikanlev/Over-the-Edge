@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7805b2c94bff8e47a4bac1b9ef95de8, type: 3}
+  m_Name: WC_GrenadeLauncher
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponConfig
+  weaponName: "\u0413\u0440\u0430\u043D\u0430\u0442\u043E\u043C\u0451\u0442"
+  weaponClass: 2
+  rarity: 1
+  dropWeight: 4
+  icon: {fileID: 0}
+  damage: 50
+  splashDamage: 25
+  splashRadius: 4
+  selfDamageOnSplash: 35
+  infiniteRange: 1
+  meleeRange: 2.2
+  fireInterval: 0.75
+  knockbackForce: 0
+  usesHealthAsAmmo: 0
+  healthCostPerShot: 1
+  healPercentOnPickup: 0
+  canThrowWeapon: 0
+  throwDamage: 10
+  throwCooldown: 2
+  throwSpeed: 24
+  thrownPickupPrefab: {fileID: 0}
+  infiniteMagazine: 0
+  magazineSize: 8
+  ammoGivenOnPickup: 12
+  reloadDuration: 2.5
+  autoReloadTick: 1
+  autoReloadInterval: 3
+  isArcGrenade: 1
+  isDirectProjectile: 0
+  projectileSpeed: 28
+  projectilePrefab: {fileID: 8135301075362923955, guid: a8534512995f003448b1343e373cdbb7, type: 3}
+  explosionEffectPrefab: {fileID: 5688514747353291318, guid: 9493b2ee8a460c54f8a5e1d37bd7fd14, type: 3}
+  usesHeatSystem: 0
+  maxHeat: 70
+  heatPerShot: 0.5
+  warningHeatThreshold: 50
+  heatCoolDelay: 5
+  heatCoolPerSecond: 10
+  breakOnMaxHeat: 1
+  showFireCooldownLabel: 1
+  cooldownLabelUpdateStep: 0.1
+  fireCooldownFormat: "\u041A\u0414: {0:0.0}\u0441"
